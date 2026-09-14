@@ -165,6 +165,57 @@ export const FESTIVE_CONFIGS: Record<string, FestiveTheme> = {
     celebrationChords: [523.25, 659.25, 783.99, 1046.5],
   },
 
+  // 🏮 地藏王菩薩聖誕當天 (農曆七月廿九正日 / 國曆 09-10)
+  jizangBirthday: {
+    id: "jizangBirthday",
+    name: "地藏王菩薩聖誕 (正日)",
+    nameEn: "Ksitigarbha Bodhisattva's Birthday",
+    nameFil: "Kaarawan ni Ksitigarbha Bodhisattva",
+    startDate: "09-10 00:00",
+    endDate: "09-10 23:59",
+    heroIconUrl: "https://lh3.googleusercontent.com/d/1l_S7fKQL1cqh7DnLju77V4BQ3AYqLVDe",
+    heroVideoUrl: "/videos/jizang_birthday.mp4", // 內建高畫質仰角微距巡禮影片，支援自動循環播放與 Google Drive 直連網址替換
+    particleColors: ["#FEF08A", "#F59E0B", "#B45309", "#FFFFFF"],
+    glowColor: "rgba(245, 158, 11, 0.55)",
+    promptInitial: "🪷 誠心點擊心燈 ‧ 集福三次",
+    promptInitialEn: "🪷 Sincerity lights the lamp of the heart, tap 3 times",
+    promptInitialFil: "🪷 Sindihan ang ilawan ng puso, pindutin nang 3 beses",
+    promptSuccess: "✨ 摩尼放光，度脫一切！✨",
+    promptSuccessEn: "✨ Mani Jewel Radiates Light, Delivering All Beings! ✨",
+    promptSuccessFil: "✨ Liwanag ng Mani Jewel, Kaligtasan para sa Lahat! ✨",
+    blessingText: "✨ 地獄不空 ‧ 誓不成佛 ✨",
+    blessingTextEn: "✨ Not Until Hells Are Emptied Will I Attain Buddhahood ✨",
+    blessingTextFil: "✨ Hangga't May Naghihirap, Hindi Ako Titigil sa Pagtulong ✨",
+    blessingPosition: "top", // 指定置於聖像正上方
+    sparkleFreqBase: 440.0,
+    celebrationChords: [349.23, 440.0, 523.25, 698.46],
+  },
+
+  // 🏮 地藏王菩薩聖誕慶期 (孝親月 / 國曆 08-12 ~ 09-30)
+  jizangMonth: {
+    id: "jizangMonth",
+    name: "地藏王菩薩聖誕慶期 (孝親月)",
+    nameEn: "Ksitigarbha Filial Piety Month",
+    nameFil: "Buwan ng Paggunita kay Ksitigarbha",
+    startDate: "08-12 00:00",
+    endDate: "09-30 23:59",
+    heroIconUrl: "https://lh3.googleusercontent.com/d/11vKXvOsss3gXT6waK4bG5K6MCWTu7SGu",
+    particleColors: ["#FEF08A", "#F59E0B", "#B45309", "#FFFFFF"],
+    glowColor: "rgba(245, 158, 11, 0.5)",
+    promptInitial: "🕯️ 誠心點亮心燈，感念菩薩大願",
+    promptInitialEn: "🕯️ Sincerity lights the lamp of the heart, honoring the great vows",
+    promptInitialFil: "🕯️ Sindihan ang ilawan ng puso, alalahanin ang dakilang panata",
+    promptSuccess: "✨ 大願宏深，度脫一切！✨",
+    promptSuccessEn: "✨ Vast & Profound Vows, Delivering All Beings! ✨",
+    promptSuccessFil: "✨ Dakilang Panata, Kaligtasan para sa Lahat! ✨",
+    blessingText: "✨ 孝親感恩 ‧ 廣積善根 ✨",
+    blessingTextEn: "✨ Filial Gratitude ‧ Cultivating Wholesome Roots ✨",
+    blessingTextFil: "✨ Pasasalamat sa Magulang ‧ Pagtatanim ng Kabutihan ✨",
+    blessingPosition: "top", // 指定置於聖像正上方
+    sparkleFreqBase: 440.0,
+    celebrationChords: [349.23, 440.0, 523.25, 698.46],
+  },
+
   // 🥮 中秋佳節 (八月十五)
   midAutumn: {
     id: "midAutumn",
@@ -213,57 +264,6 @@ export const FESTIVE_CONFIGS: Record<string, FestiveTheme> = {
     blessingPosition: "top",
     sparkleFreqBase: 523.25,
     celebrationChords: [440.00, 554.37, 659.25, 880.00],
-  },
-
-  // 🏮 地藏王菩薩聖誕當天 (農曆七月廿九正日 / 國曆 09-10)
-  jizangBirthday: {
-    id: "jizangBirthday",
-    name: "地藏王菩薩聖誕 (正日)",
-    nameEn: "Ksitigarbha Bodhisattva's Birthday",
-    nameFil: "Kaarawan ni Ksitigarbha Bodhisattva",
-    startDate: "09-10 00:00",
-    endDate: "09-10 23:59",
-    heroIconUrl: "https://lh3.googleusercontent.com/d/1l_S7fKQL1cqh7DnLju77V4BQ3AYqLVDe",
-    heroVideoUrl: "/videos/jizang_birthday.mp4", // 內建高畫質仰角微距巡禮影片，支援自動循環播放與 Google Drive 直連網址替換
-    particleColors: ["#FEF08A", "#F59E0B", "#B45309", "#FFFFFF"],
-    glowColor: "rgba(245, 158, 11, 0.55)",
-    promptInitial: "🪷 誠心點擊心燈 ‧ 集福三次",
-    promptInitialEn: "🪷 Sincerity lights the lamp of the heart, tap 3 times",
-    promptInitialFil: "🪷 Sindihan ang ilawan ng puso, pindutin nang 3 beses",
-    promptSuccess: "✨ 摩尼放光，度脫一切！✨",
-    promptSuccessEn: "✨ Mani Jewel Radiates Light, Delivering All Beings! ✨",
-    promptSuccessFil: "✨ Liwanag ng Mani Jewel, Kaligtasan para sa Lahat! ✨",
-    blessingText: "✨ 地獄不空 ‧ 誓不成佛 ✨",
-    blessingTextEn: "✨ Not Until Hells Are Emptied Will I Attain Buddhahood ✨",
-    blessingTextFil: "✨ Hangga't May Naghihirap, Hindi Ako Titigil sa Pagtulong ✨",
-    blessingPosition: "top", // 指定置於聖像正上方
-    sparkleFreqBase: 440.0,
-    celebrationChords: [349.23, 440.0, 523.25, 698.46],
-  },
-
-  // 🏮 地藏王菩薩聖誕慶期 (孝親月 / 國曆 08-12 ~ 09-09)
-  jizangMonth: {
-    id: "jizangMonth",
-    name: "地藏王菩薩聖誕慶期 (孝親月)",
-    nameEn: "Ksitigarbha Filial Piety Month",
-    nameFil: "Buwan ng Paggunita kay Ksitigarbha",
-    startDate: "08-12 00:00",
-    endDate: "09-09 23:59",
-    heroIconUrl: "https://lh3.googleusercontent.com/d/11vKXvOsss3gXT6waK4bG5K6MCWTu7SGu",
-    particleColors: ["#FEF08A", "#F59E0B", "#B45309", "#FFFFFF"],
-    glowColor: "rgba(245, 158, 11, 0.5)",
-    promptInitial: "🕯️ 誠心點亮心燈，感念菩薩大願",
-    promptInitialEn: "🕯️ Sincerity lights the lamp of the heart, honoring the great vows",
-    promptInitialFil: "🕯️ Sindihan ang ilawan ng puso, alalahanin ang dakilang panata",
-    promptSuccess: "✨ 大願宏深，度脫一切！✨",
-    promptSuccessEn: "✨ Vast & Profound Vows, Delivering All Beings! ✨",
-    promptSuccessFil: "✨ Dakilang Panata, Kaligtasan para sa Lahat! ✨",
-    blessingText: "✨ 孝親感恩 ‧ 廣積善根 ✨",
-    blessingTextEn: "✨ Filial Gratitude ‧ Cultivating Wholesome Roots ✨",
-    blessingTextFil: "✨ Pasasalamat sa Magulang ‧ Pagtatanim ng Kabutihan ✨",
-    blessingPosition: "top", // 指定置於聖像正上方
-    sparkleFreqBase: 440.0,
-    celebrationChords: [349.23, 440.0, 523.25, 698.46],
   },
 };
 

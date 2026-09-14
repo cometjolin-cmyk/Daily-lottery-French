@@ -128,9 +128,9 @@ export default function App() {
   const [showFestiveModal, setShowFestiveModal] = useState<boolean>(false);
   const [festiveKey, setFestiveKey] = useState<string>(() => {
     try {
-      return localStorage.getItem("xingyun_festive_key") || "jizangBirthday";
+      return localStorage.getItem("xingyun_festive_key") || "jizangMonth";
     } catch {
-      return "jizangBirthday";
+      return "jizangMonth";
     }
   });
   const handleSelectFestiveKey = (key: string) => {
