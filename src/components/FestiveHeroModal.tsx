@@ -507,7 +507,7 @@ export const FestiveHeroModal: React.FC<FestiveHeroModalProps> = ({
 
         {/* 5. 節日主題標題 + 提示文案與 3 階段進度指示器 */}
         <div className="mt-3 flex flex-col items-center gap-3 z-20">
-          {!hasVideo && (
+          {!hasVideo && config.id !== "original" && nameText && (
             <div className="text-amber-950 text-lg sm:text-2xl md:text-3xl font-black tracking-widest bg-amber-100/95 border-2 border-amber-600/50 px-6 py-2.5 rounded-full backdrop-blur-md shadow-md text-center">
               {nameText}
             </div>

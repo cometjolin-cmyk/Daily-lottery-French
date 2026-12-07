@@ -128,9 +128,9 @@ export default function App() {
   const [showFestiveModal, setShowFestiveModal] = useState<boolean>(false);
   const [festiveKey, setFestiveKey] = useState<string>(() => {
     try {
-      return localStorage.getItem("xingyun_festive_key") || "jizangMonth";
+      return localStorage.getItem("xingyun_festive_key") || "auto";
     } catch {
-      return "jizangMonth";
+      return "auto";
     }
   });
   const handleSelectFestiveKey = (key: string) => {
@@ -175,12 +175,11 @@ export default function App() {
       setNebulaAnimState("ascending");
     }, 600);
 
-    // 4. 階段 3：1100ms 凝縮光芒頂點爆發，若非原始(無節日)主題則進入全螢幕節慶 Portal，否則直接開啟解籤卷軸
+    // 4. 階段 3：1100ms 凝縮光芒頂點爆發，若有設定圖示或影片則進入全螢幕互動 Portal，否則直接開啟解籤卷軸
     setTimeout(() => {
       setNebulaAnimState("idle");
-      // 4. 階段 3：1100ms 凝縮光芒頂點爆發，若為無主題(或無設定圖示與影片)則直接開啟解籤卷軸，否則進入全螢幕節慶 Portal
       const currentTheme = FESTIVE_CONFIGS[activeFestiveKey];
-      if (activeFestiveKey === "original" || (!currentTheme?.heroIconUrl && !currentTheme?.heroVideoUrl)) {
+      if (!currentTheme?.heroIconUrl && !currentTheme?.heroVideoUrl) {
         setShowModal(true);
         setIsScrollUnrolled(false);
         playZenReveal();
